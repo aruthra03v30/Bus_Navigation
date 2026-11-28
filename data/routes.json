@@ -1,0 +1,4 @@
+[
+  {"route_name":"Karur to Trichy Morning","departure":"06:30 AM","arrival":"08:15 AM","stops":["Karur Bus Stand","Kulithalai","Manapparai","Trichy Central"]},
+  {"route_name":"Trichy to Karur Evening","departure":"04:00 PM","arrival":"05:45 PM","stops":["Trichy Central","Manapparai","Kulithalai","Karur Bus Stand"]}
+]
