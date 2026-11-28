@@ -1,35 +1,42 @@
-# Bus Navigation 🚌
+# College Bus Navigation
 
-A React-based bus navigation and route tracking application. The repository currently describes user authentication, route display, and real-time tracking as its main capabilities.
+A small runnable Python route-finder added alongside the original React/TypeScript concept in this repository. It searches the sample bus schedule for routes between two stops.
 
-## 🎯 Project Goal
-Provide users with a convenient interface for accessing bus route information and tracking-related features.
+> **Important:** The included routes and timings are demonstration data. This project does not connect to a live GPS device, vehicle tracking API, or verified college transport schedule.
 
-## ✨ Features
-- User authentication.
-- Bus route display.
-- Real-time tracking functionality (as described for this project).
+## Features
+- Lists available sample stops.
+- Finds routes when the destination appears after the origin.
+- Handles stop names without case sensitivity.
+- Includes automated unit tests and GitHub Actions checks.
 
-## 🧰 Technology
-- React
+## Run locally
+Requires Python 3.10 or newer. No third-party packages are required.
 
-## 📸 Screenshots
-Add screenshots of the login page, route display, and tracking interface to help visitors understand the application.
+```bash
+git clone https://github.com/aruthra03v30/Bus_Navigation.git
+cd Bus_Navigation
+python bus_routes.py
+python bus_routes.py "Karur Bus Stand" "Trichy Central"
+```
 
-## ▶️ Getting Started
-The repository README currently identifies React but does not yet provide verified installation or run commands. Add the commands from the project's actual package configuration before publishing setup instructions.
+Run tests:
 
-## 🗺️ Suggested Documentation
-To make this project easier for recruiters and contributors to evaluate, document:
-- How users sign in.
-- How routes are selected and displayed.
-- What data source powers tracking.
-- Any APIs or mapping services used.
-- Known limitations and future improvements.
+```bash
+python -m unittest discover -s tests -v
+```
 
-## 👩‍💻 Author
-**Aruthra V S**  
-[GitHub profile](https://github.com/aruthra03v30)
+## Project files
+- `bus_routes.py` — route search logic and command-line interface.
+- `data/routes.json` — sample routes and stops.
+- `tests/test_bus_routes.py` — automated tests.
+- `.github/workflows/python-tests.yml` — CI checks.
+- `Code` — original React/TypeScript concept source file.
 
----
-A React application project focused on bus routes and navigation.
+## Future improvements
+- Connect a verified route and timetable data source.
+- Add a map interface and real GPS tracking with appropriate permissions.
+- Add secure user authentication if accounts are required.
+
+## Author
+**Aruthra V S** · [GitHub](https://github.com/aruthra03v30)
